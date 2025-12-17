@@ -4,10 +4,7 @@
   "files": [],
   "references": [
     {
-      "path": "./apps/velai-e2e"
-    },
-    {
-      "path": "./apps/velai"
+      "path": "./apps/velai-web"
     }
   ]
 }

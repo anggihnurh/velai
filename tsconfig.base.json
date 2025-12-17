@@ -16,6 +16,10 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@velai/source"]
+    "customConditions": ["@velai/source"],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./apps/velai-web/src/*"]
+    }
   }
 }
